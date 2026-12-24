@@ -1,0 +1,44 @@
+# Unity'nin yeniden ürettiği klasörler
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Build çıktıları (ayrıca zip'lenip teslim edilir)
+/[Bb]uild/
+/[Bb]uilds/
+*.app
+*.apk
+*.exe
+
+# IDE dosyaları
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.pidb
+*.booproj
+
+# Hata ayıklama ve sistem dosyaları
+*.pdb
+*.mdb
+sysinfo.txt
+crashlytics-build.properties
+.DS_Store
+Thumbs.db
+Thumbs.db.meta
+
+# Yerel yardımcı dosyalar
+/_preview_tmp.png
+/Tools/_claude/
+/Tools/_to_delete/
+/Tools/sfx_preview/
+/Tools/_*.png
+/Tools/*.unity
