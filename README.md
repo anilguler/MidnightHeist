@@ -11,7 +11,7 @@ A 2D top-down stealth game. You are a thief in a guarded building at night: find
 
 ## How to run
 
-- **Build:** open `MidnightHeist.app` (macOS, Apple Silicon). If macOS blocks it, right-click the app and choose _Open_.
+- **Build (Windows):** submitted separately. Extract `Windows.zip` and run `MidnightHeist.exe` inside the `MidnightHeist` folder.
 - **Editor:** open the project folder in Unity, open `Assets/_Project/Scenes/MainMenu.unity` and press Play.
 
 ## Goal
