@@ -7,7 +7,7 @@ A 2D top-down stealth game. You are a thief in a guarded building at night: find
 - **Author:** Anıl Güler
 - **Engine:** Unity 6000.6.4f1 (URP 2D, Input System, TextMeshPro)
   
-**[Gameplay video (3 min)](https://github.com/anilguler/MidnightHeist/releases/download/v1.0/MidnightHeist_Sunum_4K.mp4)** | **[Download the build](https://github.com/anilguler/MidnightHeist/releases/latest)**
+**[Gameplay video (3 min)](https://github.com/anilguler/MidnightHeist/releases/download/v1.0/MidnightHeist_Sunum_4K.mp4)**
 
 ## How to run
 
